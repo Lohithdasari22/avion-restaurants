@@ -1,0 +1,339 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Avion Restaurants | Digital Menu</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #F4E9D5;
+  color: #4D1729;
+  font-family: 'Poppins', sans-serif;
+}
+
+header {
+  background: #651C32;
+  color: #F4E9D5;
+  text-align: center;
+  padding: 45px 15px 35px;
+  border-bottom: 4px solid #C7A56A;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 39px;
+  letter-spacing: 5px;
+}
+
+.tagline {
+  font-size: 10px;
+  letter-spacing: 4px;
+  margin-top: 10px;
+  color: #E3C89C;
+}
+
+.header-line {
+  width: 65px;
+  height: 2px;
+  background: #C7A56A;
+  margin: 20px auto;
+}
+
+header p {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 16px;
+}
+
+.menu-intro {
+  text-align: center;
+  padding: 35px 15px 15px;
+}
+
+.menu-intro h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 29px;
+}
+
+.menu-intro p {
+  font-size: 11px;
+  margin-top: 8px;
+  letter-spacing: 2px;
+  color: #97765C;
+}
+
+.container {
+  max-width: 650px;
+  margin: auto;
+  padding: 15px 18px 50px;
+}
+
+.category {
+  margin-top: 35px;
+}
+
+.category-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  border-bottom: 1px solid #C7A56A;
+  padding-bottom: 12px;
+  margin-bottom: 20px;
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 0;
+  border-bottom: 1px dashed #D5BFA3;
+}
+
+.item-info {
+  flex: 1;
+}
+
+.item-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #57172D;
+}
+
+.item-desc {
+  font-size: 10px;
+  color: #947B68;
+  margin-top: 5px;
+  line-height: 1.6;
+}
+
+.price {
+  font-family: 'Playfair Display', serif;
+  font-size: 17px;
+  font-weight: 700;
+  white-space: nowrap;
+  color: #7A203C;
+}
+
+.tag {
+  font-size: 9px;
+  margin-left: 5px;
+}
+
+.veg {
+  color: #36804A;
+}
+
+.nonveg {
+  color: #A92C32;
+}
+
+.special {
+  background: #651C32;
+  color: #F4E9D5;
+  padding: 25px;
+  text-align: center;
+  margin-top: 40px;
+  border: 1px solid #C7A56A;
+}
+
+.special h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+}
+
+.special p {
+  font-size: 11px;
+  margin-top: 10px;
+  color: #E9D5BB;
+}
+
+footer {
+  text-align: center;
+  background: #651C32;
+  color: #F4E9D5;
+  padding: 30px 15px;
+}
+
+footer h3 {
+  font-family: 'Playfair Display', serif;
+  letter-spacing: 3px;
+}
+
+footer p {
+  font-size: 10px;
+  margin-top: 10px;
+  color: #E3C89C;
+}
+
+@media(max-width:400px) {
+  .logo { font-size: 32px; }
+  .container { padding-left: 15px; padding-right: 15px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">AVION</div>
+  <div class="tagline">R E S T A U R A N T S</div>
+  <div class="header-line"></div>
+  <p>A Taste of Royal Indian Cuisine</p>
+</header>
+
+<div class="menu-intro">
+  <h2>Our Menu</h2>
+  <p>CRAFTED WITH LOVE · SERVED WITH TRADITION</p>
+</div>
+
+<div class="container">
+
+  <section class="category">
+    <h2 class="category-title">✦ Signature Biryanis</h2>
+
+    <div class="menu-item">
+      <div class="item-info">
+        <div class="item-name">Chicken Dum Biryani <span class="tag nonveg">●</span></div>
+        <div class="item-desc">Traditional aromatic dum cooked chicken biryani.</div>
+      </div>
+      <div class="price">₹220</div>
+    </div>
+
+    <div class="menu-item">
+      <div class="item-info">
+        <div class="item-name">Special Chicken Biryani <span class="tag nonveg">●</span></div>
+        <div class="item-desc">Our special house-style chicken biryani.</div>
+      </div>
+      <div class="price">₹260</div>
+    </div>
+
+    <div class="menu-item">
+      <div class="item-info">
+        <div class="item-name">Mutton Dum Biryani <span class="tag nonveg">●</span></div>
+        <div class="item-desc">Tender mutton layered with fragrant basmati rice.</div>
+      </div>
+      <div class="price">₹320</div>
+    </div>
+
+    <div class="menu-item">
+      <div class="item-info">
+        <div class="item-name">Veg Biryani <span class="tag veg">●</span></div>
+        <div class="item-desc">Flavourful rice with fresh vegetables and spices.</div>
+      </div>
+      <div class="price">₹180</div>
+    </div>
+
+    <div class="menu-item">
+      <div class="item-info">
+        <div class="item-name">Paneer Biryani <span class="tag veg">●</span></div>
+        <div class="item-desc">Spiced paneer and aromatic basmati rice.</div>
+      </div>
+      <div class="price">₹220</div>
+    </div>
+  </section>
+
+  <section class="category">
+    <h2 class="category-title">✦ Indian Breads</h2>
+
+    <div class="menu-item">
+      <div class="item-info">
+        <div class="item-name">Butter Naan <span class="tag veg">●</span></div>
+        <div class="item-desc">Soft tandoor baked naan brushed with butter.</div>
+      </div>
+      <div class="price">₹50</div>
+    </div>
+
+    <div class="menu-item">
+      <div class="item-info">
+        <div class="item-name">Plain Naan <span class="tag veg">●</span></div>
+        <div class="item-desc">Classic soft Indian flatbread.</div>
+      </div>
+      <div class="price">₹40</div>
+    </div>
+
+    <div class="menu-item">
+      <div class="item-info">
+        <div class="item-name">Garlic Naan <span class="tag veg">●</span></div>
+        <div class="item-desc">Naan topped with garlic and fresh herbs.</div>
+      </div>
+      <div class="price">₹60</div>
+    </div>
+
+    <div class="menu-item">
+      <div class="item-info">
+        <div class="item-name">Butter Roti <span class="tag veg">●</span></div>
+        <div class="item-desc">Traditional whole wheat roti with butter.</div>
+      </div>
+      <div class="price">₹35</div>
+    </div>
+  </section>
+
+  <section class="category">
+    <h2 class="category-title">✦ Royal Curries</h2>
+
+    <div class="menu-item">
+      <div class="item-info">
+        <div class="item-name">Butter Chicken <span class="tag nonveg">●</span></div>
+        <div class="item-desc">Creamy tomato gravy with tender chicken.</div>
+      </div>
+      <div class="price">₹240</div>
+    </div>
+
+    <div class="menu-item">
+      <div class="item-info">
+        <div class="item-name">Chicken Tikka Masala <span class="tag nonveg">●</span></div>
+        <div class="item-desc">Smoky chicken tikka in rich masala gravy.</div>
+      </div>
+      <div class="price">₹260</div>
+    </div>
+
+    <div class="menu-item">
+      <div class="item-info">
+        <div class="item-name">Kadai Chicken <span class="tag nonveg">●</span></div>
+        <div class="item-desc">Chicken cooked with peppers and kadai spices.</div>
+      </div>
+      <div class="price">₹250</div>
+    </div>
+
+    <div class="menu-item">
+      <div class="item-info">
+        <div class="item-name">Paneer Butter Masala <span class="tag veg">●</span></div>
+        <div class="item-desc">Paneer cubes in a creamy butter tomato gravy.</div>
+      </div>
+      <div class="price">₹220</div>
+    </div>
+
+    <div class="menu-item">
+      <div class="item-info">
+        <div class="item-name">Dal Tadka <span class="tag veg">●</span></div>
+        <div class="item-desc">Yellow lentils tempered with Indian spices.</div>
+      </div>
+      <div class="price">₹160</div>
+    </div>
+  </section>
+
+  <div class="special">
+    <h3>Experience the Royal Taste</h3>
+    <p>Freshly prepared. Rich in flavour. Made for you.</p>
+  </div>
+
+</div>
+
+<footer>
+  <h3>AVION RESTAURANTS</h3>
+  <p>GOOD FOOD · GOOD MOMENTS · GREAT MEMORIES</p>
+  <p>Thank you for dining with us.</p>
+</footer>
+
+</body>
+</html>
